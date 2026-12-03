@@ -15,7 +15,7 @@ const TESTIMONIALS = [
     initials: "RV",
     quote:
       "Finally understood my tenant rights in plain language. This feels like having a lawyer in my pocket.",
-    color: "bg-accent",
+    color: "bg-accent text-accent-foreground",
   },
   {
     name: "Anjali Reddy",
@@ -32,15 +32,13 @@ export function SocialProof() {
     <section id="testimonials" className="scroll-mt-20 py-20 sm:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div
-          className="relative overflow-hidden rounded-3xl px-6 py-16 shadow-premium sm:px-12"
-          style={{ background: "linear-gradient(135deg, var(--navy), var(--primary))" }}
+          className="relative overflow-hidden rounded-3xl border border-border bg-card px-6 py-16 shadow-premium sm:px-12"
         >
-          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(16,185,129,0.25),transparent_45%)]" />
           <div className="relative mx-auto max-w-2xl text-center">
             <span className="text-sm font-bold uppercase tracking-wider text-secondary">
               Social Proof
             </span>
-            <h2 className="mt-3 text-3xl font-extrabold text-white sm:text-4xl">
+            <h2 className="mt-3 text-3xl font-extrabold text-foreground sm:text-4xl">
               What Citizens Say
             </h2>
           </div>
@@ -49,22 +47,22 @@ export function SocialProof() {
             {TESTIMONIALS.map((t) => (
               <div
                 key={t.name}
-                className="hover-lift rounded-2xl border border-white/10 bg-white/[0.06] p-6 backdrop-blur-md"
+                className="hover-lift rounded-2xl border border-border bg-background p-6"
               >
                 <Quote className="h-7 w-7 text-secondary" />
-                <p className="mt-4 text-[15px] leading-relaxed text-white/90">"{t.quote}"</p>
+                <p className="mt-4 text-[15px] leading-relaxed text-foreground">"{t.quote}"</p>
                 <div className="mt-5 flex gap-0.5">
                   {Array.from({ length: 5 }).map((_, i) => (
                     <Star key={i} className="h-4 w-4 fill-accent text-accent" />
                   ))}
                 </div>
                 <div className="mt-5 flex items-center gap-3">
-                  <span className={`grid h-11 w-11 place-items-center rounded-full ${t.color} text-sm font-bold text-white`}>
+                  <span className={`grid h-11 w-11 place-items-center rounded-full ${t.color} text-sm font-bold`}>
                     {t.initials}
                   </span>
                   <div className="leading-tight">
-                    <p className="text-sm font-semibold text-white">{t.name}</p>
-                    <p className="text-xs text-white/60">{t.city}</p>
+                    <p className="text-sm font-semibold text-foreground">{t.name}</p>
+                    <p className="text-xs text-muted-foreground">{t.city}</p>
                   </div>
                 </div>
               </div>

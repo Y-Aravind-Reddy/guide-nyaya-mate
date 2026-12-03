@@ -22,6 +22,8 @@
   --color-primary: var(--primary);
   --color-primary-foreground: var(--primary-foreground);
   --color-primary-light: var(--primary-light);
+  --color-action: var(--action);
+  --color-action-foreground: var(--action-foreground);
   --color-secondary: var(--secondary);
   --color-secondary-foreground: var(--secondary-foreground);
   --color-accent: var(--accent);
@@ -79,7 +81,7 @@
   --accent: #ff9933;
   --accent-foreground: #212121;
 
-  --navy: #212121;
+  --navy: #f8f9f6;
 
   --muted: #f8f9f6;
   --muted-foreground: #212121;
@@ -123,6 +125,20 @@
 /* ---------- Gradients & utilities ---------- */
 @utility text-gradient-primary {
   color: var(--color-primary);
+}
+
+/* Legacy dark-surface utility now resolves to the soft-white theme surface. */
+@utility bg-navy {
+  background-color: var(--color-background);
+}
+
+.bg-navy.text-white,
+.bg-navy .text-white {
+  color: var(--color-foreground);
+}
+
+.bg-navy [class*="text-white/"] {
+  color: var(--color-muted-foreground);
 }
 
 @utility glass-card {

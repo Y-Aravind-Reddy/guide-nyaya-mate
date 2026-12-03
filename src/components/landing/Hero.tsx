@@ -100,7 +100,7 @@ export function Hero() {
             {/* messages */}
             <div className="max-h-[420px] space-y-4 overflow-hidden px-4 py-5">
               <div className="flex justify-end">
-                <div className="max-w-[80%] rounded-2xl rounded-tr-md bg-primary px-4 py-2.5 text-sm font-medium text-primary-foreground shadow-soft">
+                <div className="max-w-[80%] rounded-2xl rounded-tr-md bg-accent/15 px-4 py-2.5 text-sm font-medium text-foreground shadow-soft">
                   How do I apply for a passport in India?
                 </div>
               </div>

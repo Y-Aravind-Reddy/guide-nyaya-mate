@@ -57,5 +57,5 @@ export function getCategoryColor(category?: string | null): string {
 /** Tint style for icons/tags on light backgrounds (≈10% alpha). */
 export function categoryTint(category?: string | null): { backgroundColor: string; color: string } {
   const hex = getCategoryColor(category);
-  return { backgroundColor: `${hex}1a`, color: hex };
+  return { backgroundColor: `${hex}1a`, color: hex === "#FF9933" ? "#212121" : hex };
 }
