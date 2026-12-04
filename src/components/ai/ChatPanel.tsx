@@ -200,7 +200,7 @@ export function ChatPanel({
           if (m.role === "user") {
             return (
               <div key={m.id} className="flex justify-end">
-                <div className="max-w-[85%] rounded-2xl rounded-br-md bg-primary px-4 py-2.5 text-sm text-primary-foreground">
+                <div className="max-w-[85%] rounded-2xl rounded-br-md bg-accent/15 px-4 py-2.5 text-sm text-foreground">
                   {text}
                 </div>
               </div>
@@ -308,7 +308,7 @@ export function ChatPanel({
                         await feedback("down", text, comment.trim());
                         setComment("");
                       }}
-                      className="rounded-md bg-primary px-3 py-1.5 text-xs font-medium text-primary-foreground hover:opacity-90"
+                      className="rounded-md bg-accent px-3 py-1.5 text-xs font-medium text-accent-foreground hover:bg-accent/90"
                     >
                       Send details
                     </button>

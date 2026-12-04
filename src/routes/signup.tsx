@@ -58,26 +58,26 @@ function RobotIllustration() {
     <svg viewBox="0 0 240 240" className="h-56 w-56 drop-shadow-xl" role="img" aria-label="Friendly AI robot">
       <defs>
         <linearGradient id="body-su" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#2563eb" />
-          <stop offset="100%" stopColor="#2563eb" />
+          <stop offset="0%" stopColor="var(--accent)" />
+          <stop offset="100%" stopColor="var(--secondary)" />
         </linearGradient>
       </defs>
-      <ellipse cx="120" cy="216" rx="64" ry="12" fill="#000" opacity="0.12" />
-      <rect x="108" y="38" width="24" height="22" rx="6" fill="#94a3b8" />
-      <circle cx="120" cy="34" r="9" fill="#10b981" />
+      <ellipse cx="120" cy="216" rx="64" ry="12" fill="var(--foreground)" opacity="0.12" />
+      <rect x="108" y="38" width="24" height="22" rx="6" fill="var(--border)" />
+      <circle cx="120" cy="34" r="9" fill="var(--secondary)" />
       <rect x="58" y="58" width="124" height="100" rx="32" fill="url(#body-su)" />
-      <rect x="74" y="80" width="92" height="56" rx="22" fill="#111827" />
-      <circle cx="102" cy="108" r="11" fill="#10b981" />
-      <circle cx="138" cy="108" r="11" fill="#10b981" />
-      <circle cx="105" cy="105" r="3.5" fill="#fff" />
-      <circle cx="141" cy="105" r="3.5" fill="#fff" />
-      <path d="M104 126 Q120 138 136 126" stroke="#10b981" strokeWidth="4" fill="none" strokeLinecap="round" />
+      <rect x="74" y="80" width="92" height="56" rx="22" fill="var(--foreground)" />
+      <circle cx="102" cy="108" r="11" fill="var(--secondary)" />
+      <circle cx="138" cy="108" r="11" fill="var(--secondary)" />
+      <circle cx="105" cy="105" r="3.5" fill="var(--card)" />
+      <circle cx="141" cy="105" r="3.5" fill="var(--card)" />
+      <path d="M104 126 Q120 138 136 126" stroke="var(--secondary)" strokeWidth="4" fill="none" strokeLinecap="round" />
       <rect x="78" y="162" width="84" height="46" rx="20" fill="url(#body-su)" />
-      <rect x="96" y="176" width="48" height="8" rx="4" fill="#f59e0b" />
-      <rect x="40" y="92" width="16" height="46" rx="8" fill="#2563eb" />
-      <rect x="184" y="92" width="16" height="46" rx="8" fill="#2563eb" />
-      <circle cx="48" cy="140" r="10" fill="#f59e0b" />
-      <circle cx="192" cy="140" r="10" fill="#f59e0b" />
+      <rect x="96" y="176" width="48" height="8" rx="4" fill="var(--accent)" />
+      <rect x="40" y="92" width="16" height="46" rx="8" fill="var(--secondary)" />
+      <rect x="184" y="92" width="16" height="46" rx="8" fill="var(--secondary)" />
+      <circle cx="48" cy="140" r="10" fill="var(--accent)" />
+      <circle cx="192" cy="140" r="10" fill="var(--accent)" />
     </svg>
   );
 }
@@ -173,12 +173,11 @@ function SignupPage() {
     <div className="min-h-screen bg-background lg:grid lg:grid-cols-2">
       {/* Left panel */}
       <div
-        className="relative hidden overflow-hidden p-10 text-white lg:flex lg:flex-col xl:p-14"
-        style={{ background: "linear-gradient(150deg, var(--navy), #1f2937)" }}
+        className="relative hidden overflow-hidden border-r border-border bg-background p-10 text-foreground lg:flex lg:flex-col xl:p-14"
       >
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(16,185,129,0.28),transparent_45%)]" />
+        <div className="pointer-events-none absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-accent via-card to-secondary" />
         <div className="relative z-10">
-          <Logo light />
+          <Logo />
         </div>
 
         <div className="relative z-10 mx-auto mt-8 flex h-64 w-full max-w-sm items-center justify-center">
@@ -186,7 +185,7 @@ function SignupPage() {
           {DOCS.map((d) => (
             <span
               key={d.label}
-              className={`absolute ${d.className} flex items-center gap-1.5 rounded-xl border border-white/20 bg-white/10 px-3 py-2 text-xs font-semibold text-white backdrop-blur-md`}
+              className={`absolute ${d.className} flex items-center gap-1.5 rounded-xl border border-border bg-card px-3 py-2 text-xs font-semibold text-foreground shadow-soft`}
             >
               <CreditCard className="h-3.5 w-3.5 text-secondary" />
               {d.label}
@@ -199,7 +198,7 @@ function SignupPage() {
             Join thousands navigating <span className="text-secondary">Legal Rights</span> &
             Government Services
           </h1>
-          <p className="mt-3 text-white/70">
+          <p className="mt-3 text-muted-foreground">
             Simple language. Clear guidance. Empowering every citizen.
           </p>
 
@@ -207,7 +206,7 @@ function SignupPage() {
             {FEATURES.map((f) => (
               <div
                 key={f.label}
-                className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.06] px-4 py-3 backdrop-blur-md"
+                className="flex items-center gap-3 rounded-xl border border-border bg-card px-4 py-3"
               >
                 <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-secondary/20 text-secondary">
                   <f.icon className="h-4 w-4" />
@@ -218,10 +217,10 @@ function SignupPage() {
           </div>
 
           <div className="mt-7 flex flex-wrap items-center gap-3">
-            <span className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-xs font-semibold backdrop-blur-md">
+            <span className="inline-flex items-center gap-2 rounded-full bg-muted px-4 py-2 text-xs font-semibold">
               <Lock className="h-3.5 w-3.5 text-secondary" /> 256-bit Encryption
             </span>
-            <span className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-xs font-semibold backdrop-blur-md">
+            <span className="inline-flex items-center gap-2 rounded-full bg-muted px-4 py-2 text-xs font-semibold">
               <ShieldCheck className="h-3.5 w-3.5 text-secondary" /> Trusted by Citizens
             </span>
           </div>
@@ -300,7 +299,7 @@ function SignupPage() {
               </span>
             </label>
 
-            <Button type="submit" disabled={loading} className="h-11 w-full bg-primary text-base font-semibold text-primary-foreground shadow-soft hover:bg-primary/90">
+            <Button type="submit" disabled={loading} className="h-11 w-full bg-accent text-base font-semibold text-accent-foreground shadow-soft hover:bg-accent/90">
               {loading && <Loader2 className="h-4 w-4 animate-spin" />}
               Create Account
             </Button>

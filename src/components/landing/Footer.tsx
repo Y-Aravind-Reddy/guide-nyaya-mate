@@ -62,11 +62,7 @@ const SOCIALS = [
 
 export function Footer() {
   return (
-    <footer
-      style={{ backgroundColor: "var(--navy)" }}
-      className="text-white"
-      aria-labelledby="footer-heading"
-    >
+    <footer className="border-t border-border bg-background text-foreground" aria-labelledby="footer-heading">
       <h2 id="footer-heading" className="sr-only">
         Site footer
       </h2>
@@ -74,8 +70,8 @@ export function Footer() {
         <div className="grid gap-12 lg:grid-cols-[1.4fr_2.4fr_1.2fr]">
           {/* Brand */}
           <div>
-            <Logo light />
-            <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/70">
+            <Logo />
+            <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">
               Your trusted AI guide for legal rights and government services — simple, secure and
               always available.
             </p>
@@ -85,7 +81,7 @@ export function Footer() {
                 <li key={label}>
                   <a
                     href="#"
-                    className="grid h-11 w-11 place-items-center rounded-lg bg-white/10 text-white/80 transition-colors hover:bg-secondary hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[color:var(--navy)]"
+                    className="grid h-11 w-11 place-items-center rounded-lg border border-border bg-card text-muted-foreground transition-colors hover:border-secondary hover:text-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
                     aria-label={label}
                   >
                     <Icon className="h-4 w-4" aria-hidden="true" />
@@ -99,13 +95,13 @@ export function Footer() {
           <nav aria-label="Footer" className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:grid-cols-5">
             {COLUMNS.map((col) => (
               <div key={col.title}>
-                <h3 className="text-sm font-bold text-white">{col.title}</h3>
+                <h3 className="text-sm font-bold text-foreground">{col.title}</h3>
                 <ul className="mt-4 space-y-1">
                   {col.links.map((l) => (
                     <li key={`${col.title}-${l.label}`}>
                       <Link
                         to={l.to}
-                        className="inline-flex min-h-11 items-center text-sm text-white/70 transition-colors hover:text-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[color:var(--navy)]"
+                        className="inline-flex min-h-11 items-center text-sm text-secondary transition-colors hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
                       >
                         {l.label}
                       </Link>
@@ -118,8 +114,8 @@ export function Footer() {
 
           {/* Newsletter */}
           <div>
-            <h3 className="text-sm font-bold text-white">Newsletter</h3>
-            <p className="mt-4 text-sm text-white/70">
+            <h3 className="text-sm font-bold text-foreground">Newsletter</h3>
+            <p className="mt-4 text-sm text-muted-foreground">
               Get the latest guides and citizen updates.
             </p>
             <form className="mt-4 flex flex-col gap-2.5" onSubmit={(e) => e.preventDefault()}>
@@ -130,20 +126,20 @@ export function Footer() {
                 id="footer-email"
                 type="email"
                 placeholder="Your email address"
-                className="min-h-11 rounded-lg border border-white/20 bg-white/10 px-4 text-sm text-white placeholder:text-white/50 focus:border-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+                className="min-h-11 rounded-lg border border-border bg-card px-4 text-sm text-foreground placeholder:text-muted-foreground focus:border-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-ring"
               />
-              <Button className="min-h-11 bg-secondary font-semibold text-secondary-foreground hover:bg-secondary/90">
+              <Button className="min-h-11 font-semibold">
                 Subscribe
               </Button>
             </form>
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 sm:flex-row">
-          <p className="text-xs text-white/60">
+        <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-border pt-6 sm:flex-row">
+          <p className="text-xs text-muted-foreground">
             © {new Date().getFullYear()} NyayaMate AI. All rights reserved.
           </p>
-          <p className="max-w-xl text-center text-xs text-white/60 sm:text-right">
+          <p className="max-w-xl text-center text-xs text-muted-foreground sm:text-right">
             NyayaMate AI provides informational guidance only and is not a government website.{" "}
             <Link to="/disclaimer" className="font-semibold text-secondary hover:underline">
               Read the full disclaimer
