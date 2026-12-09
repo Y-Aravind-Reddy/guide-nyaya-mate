@@ -52,7 +52,7 @@ function CourthouseShield() {
         <rect x="254" y="112" width="14" height="120" />
         <rect x="116" y="236" width="168" height="16" rx="3" />
       </g>
-      <rect x="116" y="252" width="168" height="8" rx="3" fill="#111827" />
+      <rect x="116" y="252" width="168" height="8" rx="3" fill="#212121" />
       {/* steps */}
       <rect x="104" y="262" width="192" height="9" rx="3" fill="#e5e7eb" />
       <rect x="92" y="273" width="216" height="9" rx="3" fill="#f8f9f6" />

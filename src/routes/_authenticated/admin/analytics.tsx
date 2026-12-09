@@ -115,15 +115,15 @@ function AnalyticsPage() {
             <AreaChart data={data?.knowledgeGrowth ?? []}>
               <defs>
                 <linearGradient id="kg" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="5%" stopColor="hsl(var(--primary))" stopOpacity={0.35} />
-                  <stop offset="95%" stopColor="hsl(var(--primary))" stopOpacity={0} />
+                  <stop offset="5%" stopColor="var(--secondary)" stopOpacity={0.35} />
+                  <stop offset="95%" stopColor="var(--secondary)" stopOpacity={0} />
                 </linearGradient>
               </defs>
               <CartesianGrid strokeDasharray="3 3" className="stroke-border" />
               <XAxis dataKey="date" tick={{ fontSize: 11 }} tickFormatter={(d) => String(d).slice(5)} />
               <YAxis allowDecimals={false} tick={{ fontSize: 11 }} width={28} />
               <Tooltip />
-              <Area type="monotone" dataKey="count" stroke="hsl(var(--primary))" fill="url(#kg)" strokeWidth={2} />
+              <Area type="monotone" dataKey="count" stroke="var(--secondary)" fill="url(#kg)" strokeWidth={2} />
             </AreaChart>
           </ResponsiveContainer>
         </div>

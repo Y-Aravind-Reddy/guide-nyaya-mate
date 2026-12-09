@@ -75,7 +75,7 @@ export function Footer() {
               Your trusted AI guide for legal rights and government services — simple, secure and
               always available.
             </p>
-            <TrustBadges light className="mt-6" />
+            <TrustBadges className="mt-6" />
             <ul className="mt-6 flex gap-2.5">
               {SOCIALS.map(({ Icon, label }) => (
                 <li key={label}>

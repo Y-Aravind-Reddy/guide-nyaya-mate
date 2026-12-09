@@ -132,15 +132,15 @@ function AiUsagePage() {
                   <AreaChart data={data?.trend ?? []}>
                     <defs>
                       <linearGradient id="usageFill" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%" stopColor="hsl(var(--primary))" stopOpacity={0.3} />
-                        <stop offset="100%" stopColor="hsl(var(--primary))" stopOpacity={0} />
+                        <stop offset="0%" stopColor="var(--secondary)" stopOpacity={0.3} />
+                        <stop offset="100%" stopColor="var(--secondary)" stopOpacity={0} />
                       </linearGradient>
                     </defs>
                     <CartesianGrid strokeDasharray="3 3" className="stroke-border" />
                     <XAxis dataKey="date" tick={{ fontSize: 11 }} tickFormatter={(d) => d.slice(5)} />
                     <YAxis tick={{ fontSize: 11 }} allowDecimals={false} />
                     <Tooltip />
-                    <Area type="monotone" dataKey="count" stroke="hsl(var(--primary))" fill="url(#usageFill)" />
+                    <Area type="monotone" dataKey="count" stroke="var(--secondary)" fill="url(#usageFill)" />
                   </AreaChart>
                 </ResponsiveContainer>
               </div>
